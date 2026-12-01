@@ -7,12 +7,12 @@
 **Download. Convert. Lock it away.**
 A fast Windows media downloader, converter and encrypted vault — all in one app.
 
-[![Latest Release](https://img.shields.io/github/v/release/YOUR-USERNAME/YOUR-REPO?color=2ecc71&label=download)](https://github.com/YOUR-USERNAME/YOUR-REPO/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/YOUR-USERNAME/YOUR-REPO/total?color=blue)](https://github.com/YOUR-USERNAME/YOUR-REPO/releases)
+[![Latest Release](https://img.shields.io/github/v/release/JohnssNoww001/SILK-SAVE?color=2ecc71&label=download)](https://github.com/JohnssNoww001/SILK-SAVE/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/JohnssNoww001/SILK-SAVE/total?color=blue)](https://github.com/JohnssNoww001/SILK-SAVE/releases)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)
 ![Built with](https://img.shields.io/badge/built%20with-Rust%20%2B%20Tauri%202-orange)
 
-[**⬇ Download for Windows**](https://github.com/YOUR-USERNAME/YOUR-REPO/releases/latest)
+[**⬇ Download for Windows**](https://github.com/JohnssNoww001/SILK-SAVE/releases/latest)
 
 <img src="assets/screenshot-main.png" alt="Silk Save main window" width="800">
 
@@ -49,7 +49,7 @@ A fast Windows media downloader, converter and encrypted vault — all in one ap
 
 ## 🚀 Install
 
-1. Go to the [**Releases page**](https://github.com/YOUR-USERNAME/YOUR-REPO/releases/latest)
+1. Go to the [**Releases page**](https://github.com/JohnssNoww001/SILK-SAVE/releases/latest)
 2. Download **`Silk Save_x.x.x_x64-setup.exe`**
 3. Double-click it and follow the installer
 4. Open **Silk Save** from the Start menu
@@ -83,8 +83,8 @@ Silk Save is for personal use. Only download content you have the right to save,
 
 ## 🐞 Found a bug or have an idea?
 
-[Open an issue](https://github.com/YOUR-USERNAME/YOUR-REPO/issues) — I read them all.
+[Open an issue](https://github.com/JohnssNoww001/SILK-SAVE/issues) — I read them all.
 
 ---
 
-<div align="center">Made with ❤️ by <a href="https://github.com/YOUR-USERNAME">YOUR-NAME</a></div>
+<div align="center">Made with ❤️ by <a href="https://github.com/JohnssNoww001">JohnssNoww001</a></div>
