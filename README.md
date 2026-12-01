@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Silk Save logo" width="120">
+<img src="assets/icon.png" alt="Silk Save logo" width="120">
 
 # SILK — Silk Save
 
@@ -37,13 +37,9 @@ A fast Windows media downloader, converter and encrypted vault — all in one ap
 
 <div align="center">
 
-| Downloader | Converter |
-| :---: | :---: |
-| <img src="assets/screenshot-downloader.png" width="400"> | <img src="assets/screenshot-converter.png" width="400"> |
-
-| Encrypted Vault | Settings |
-| :---: | :---: |
-| <img src="assets/screenshot-vault.png" width="400"> | <img src="assets/screenshot-settings.png" width="400"> |
+| Converter | Encrypted Vault | Stream Sniffer |
+| :---: | :---: | :---: |
+| <img src="assets/screenshot-converter.png" width="260"> | <img src="assets/screenshot-vault.png" width="260"> | <img src="assets/screenshot-webstream-sniffer.png" width="260"> |
 
 </div>
 
@@ -70,8 +66,8 @@ A fast Windows media downloader, converter and encrypted vault — all in one ap
 ## 🛠 Build from source
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO/desktop
+git clone https://github.com/JohnssNoww001/SILK-SAVE.git
+cd SILK-SAVE/desktop
 cargo tauri build
 ```
 
